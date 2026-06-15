@@ -400,6 +400,11 @@
       .payment-methods { flex-direction: column; }
     }
   </style>
+
+  <!-- 100% privacy-first analytics -->
+<script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+
+  
 </head>
 <body>
 
